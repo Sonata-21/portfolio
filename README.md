@@ -1,1 +1,1 @@
-# Portfolio | Examples of my testing documentation: * **Checklist:** User registration. * **Test Cases:** Telegram functionality (positive/negative scenarios). * **Bug Report:** Defects report for the test website.
+# Portfolio | Examples of my testing documentation: **Checklist:** User registration. **Test Cases:** Telegram functionality (positive/negative scenarios). **Bug Report:** Defects report for the test website.
